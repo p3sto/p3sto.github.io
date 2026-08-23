@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+    /* Base shades from light to dark */
+    --light-0: #f9f5d7;
+    --light-1: #fbf1c7;
+    --light-2: #ebdbb2;
+    --light-3: #d5c4a1;
+    --light-4: #bdae93;
+    --light-5: #a89984;
+    --gray: #928374;
+    --dark-0: #7c6f64;
+    --dark-1: #665c54;
+    --dark-2: #504945;
+    --dark-3: #3c3836;
+    --dark-4: #282828;
+    --dark-5: #1d2021;
+
+    /* Colors */
+    --red: #cc241d;
+    --red-light: #fb4934;
+    --red-dark: #9d0006;
+    --green: #98971a;
+    --green-light: #b8bb26;
+    --green-dark: #797403;
+    --yellow: #d79921;
+    --yellow-light: #fabd2f;
+    --yellow-dark: #b57614;
+    --blue: #458588;
+    --blue-light: #83a598;
+    --blue-dark: #076678;
+    --purple: #b16286;
+    --purple-light: #d3869b;
+    --purple-dark: #8f3f71;
+    --aqua: #689d6a;
+    --aqua-light: #8ec07c;
+    --aqua-dark: #427b58;
+    --orange: #d65d0e;
+    --orange-light: #fe8019;
+    --orange-dark: #af3a03;
+
+    --color-gruvbox-light-fg: #fff;
+    --color-gruvbox-light-0: #fff;
+    --color-gruvbox-light-1: #fff;
+    --color-gruvbox-light-2: #fff;
+    --color-gruvbox-light-3: #fff;
+    --color-gruvbox-light-4: #fff;
+    --color-gruvbox-light-5: #fff;
+    --color-gruvbox-gray: #fff;
+    --color-gruvbox-dark-bg: #fff;
+    --color-gruvbox-dark-0: #fff;
+    --color-gruvbox-dark-1: #fff;
+    --color-gruvbox-dark-2: #fff;
+    --color-gruvbox-dark-3: #fff;
+    --color-gruvbox-dark-4: #fff;
+    --color-gruvbox-dark-5: #fff;
+
+    /* Colors */
+    --color-gruvbox-red: #fff;
+    --color-gruvbox-red-light: #fff;
+    --color-gruvbox-red-dark: #fff;
+    --color-gruvbox-green: #fff;
+    --color-gruvbox-green-light: #fff;
+    --color-gruvbox-green-dark: #fff;
+    --color-gruvbox-yellow: #fff;
+    --color-gruvbox-yellow-light: #fff;
+    --color-gruvbox-yellow-dark: #fff;
+    --color-gruvbox-blue: #fff;
+    --color-gruvbox-blue-light: #fff;
+    --color-gruvbox-blue-dark: #fff;
+    --color-gruvbox-purple: #fff;
+    --color-gruvbox-purple-light: #fff;
+    --color-gruvbox-purple-dark: #fff;
+    --color-gruvbox-aqua: #fff;
+    --color-gruvbox-aqua-light: #fff;
+    --color-gruvbox-aqua-dark: #fff;
+    --color-gruvbox-orange: #fff;
+    --color-gruvbox-orange-light: #fff;
+    --color-gruvbox-orange-dark: #fff;
+}
+
+html {
+    @apply bg-black text-white;
+}
